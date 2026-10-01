@@ -1,0 +1,6 @@
+.history/
+production/
+_restore*/
+*.json
+fp-lib-table
+*.csv
