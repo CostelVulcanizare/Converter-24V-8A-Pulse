@@ -13,3 +13,4 @@ _restore*/
 *.bak
 *-backups/
 *.json
+*.csv
