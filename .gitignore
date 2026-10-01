@@ -12,3 +12,4 @@ _restore*/
 *.lck
 *.bak
 *-backups/
+*.json
