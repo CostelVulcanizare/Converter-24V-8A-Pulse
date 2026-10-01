@@ -1,6 +1,14 @@
+# Editor history and swap files
 .history/
+*.swp
+*.swo
+
+# Generated outputs and recovery folders
 production/
 _restore*/
-*.json
-fp-lib-table
-*.csv
+
+# KiCad local preferences, locks, and backups
+*.kicad_prl
+*.lck
+*.bak
+*-backups/
