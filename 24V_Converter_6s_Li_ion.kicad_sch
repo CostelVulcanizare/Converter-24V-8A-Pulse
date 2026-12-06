@@ -3422,12 +3422,6 @@
 		(uuid "2aec0bc3-3492-4da4-a1a1-15c1f88ca9cd")
 	)
 	(junction
-		(at 35.56 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2af48ffa-23da-4ea4-bced-f3920efd21a3")
-	)
-	(junction
 		(at 48.26 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3722,6 +3716,12 @@
 		(uuid "f73806da-9bda-4361-bee3-55d2a9a1b9e0")
 	)
 	(junction
+		(at 31.75 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7ec4337-6e84-4f66-97a5-e4fc54be14c2")
+	)
+	(junction
 		(at 87.63 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3784,16 +3784,6 @@
 			(type default)
 		)
 		(uuid "02580566-63dd-4756-8ec2-d8d664d37fb7")
-	)
-	(wire
-		(pts
-			(xy 35.56 21.59) (xy 35.56 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0410e29a-11ed-417f-b573-d85782d67860")
 	)
 	(wire
 		(pts
@@ -4847,6 +4837,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 31.75) (xy 39.37 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac963f1-20b8-441e-8dc5-c60e8ccba9f1")
+	)
+	(wire
+		(pts
 			(xy 219.71 90.17) (xy 220.98 90.17)
 		)
 		(stroke
@@ -4894,6 +4894,16 @@
 			(type default)
 		)
 		(uuid "8d381042-0f8f-4ef9-b17b-dae9f70c2577")
+	)
+	(wire
+		(pts
+			(xy 31.75 31.75) (xy 31.75 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d5a8200-fd9e-4d8f-9865-97067971c8b7")
 	)
 	(wire
 		(pts
@@ -5217,16 +5227,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 31.75) (xy 39.37 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad111f9c-1de8-41b1-8d8e-efb3e2ed347c")
-	)
-	(wire
-		(pts
 			(xy 116.84 62.23) (xy 124.46 62.23)
 		)
 		(stroke
@@ -5337,7 +5337,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 24.13) (xy 39.37 24.13)
+			(xy 31.75 24.13) (xy 39.37 24.13)
 		)
 		(stroke
 			(width 0)
@@ -5447,7 +5447,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 31.75) (xy 35.56 33.02)
+			(xy 31.75 31.75) (xy 31.75 33.02)
 		)
 		(stroke
 			(width 0)
@@ -5824,16 +5824,6 @@
 			(type default)
 		)
 		(uuid "ecede2db-b40c-4f48-a1a0-5b3ff5eb8fca")
-	)
-	(wire
-		(pts
-			(xy 33.02 21.59) (xy 33.02 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed3b49cf-5c00-44b4-8a92-5fe462f256a3")
 	)
 	(wire
 		(pts
@@ -7085,7 +7075,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 33.02 16.51 90)
+		(at 26.67 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7093,32 +7083,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0e6b708a-6fdf-408a-a707-d7b6535efde0")
 		(property "Reference" "J1"
-			(at 38.1 15.2399 90)
+			(at 26.67 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 38.1 17.7799 90)
+			(at 26.67 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "TerminalBlock_Altech:Altech_AK100_1x02_P5.00mm"
-			(at 33.02 16.51 0)
+			(at 26.67 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7129,7 +7116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 16.51 0)
+			(at 26.67 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7140,7 +7127,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 33.02 16.51 0)
+			(at 26.67 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13599,7 +13586,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 35.56 33.02 0)
+		(at 31.75 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13610,7 +13597,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5040773-92dd-4692-a6e5-1466e6cff38c")
 		(property "Reference" "#PWR01"
-			(at 35.56 39.37 0)
+			(at 31.75 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13621,7 +13608,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 38.1 0)
+			(at 31.75 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13631,7 +13618,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 33.02 0)
+			(at 31.75 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13642,7 +13629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 33.02 0)
+			(at 31.75 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13653,7 +13640,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 35.56 33.02 0)
+			(at 31.75 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
