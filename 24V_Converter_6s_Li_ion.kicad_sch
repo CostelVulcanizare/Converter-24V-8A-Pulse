@@ -3350,6 +3350,12 @@
 		(uuid "00e461aa-9a97-4bbf-a6f9-17397af201a1")
 	)
 	(junction
+		(at 148.59 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "043d2f30-164b-458f-9fcd-5cd2b5657ae6")
+	)
+	(junction
 		(at 242.57 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3374,6 +3380,12 @@
 		(uuid "14ab53da-57db-4851-99a9-21e35b2b8b0d")
 	)
 	(junction
+		(at 199.39 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18b7ae3d-f204-4868-8e1b-e92257c9c533")
+	)
+	(junction
 		(at 116.84 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3390,6 +3402,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e5cd898-1df5-4424-85ae-4e41fd1c8878")
+	)
+	(junction
+		(at 199.39 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20771aee-f0e7-43f0-95fc-52f3811c48d6")
 	)
 	(junction
 		(at 175.26 101.6)
@@ -3506,6 +3524,12 @@
 		(uuid "55660e13-90f4-4dc4-9e7d-3a140c755608")
 	)
 	(junction
+		(at 148.59 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5cd9a2b3-5477-4d4e-baf4-e32f22c3359e")
+	)
+	(junction
 		(at 48.26 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3584,10 +3608,10 @@
 		(uuid "a59233d6-8996-4f0d-baec-50e03e5bd17a")
 	)
 	(junction
-		(at 116.84 34.29)
+		(at 199.39 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a6c52737-ed03-4a45-9973-71167f3dd746")
+		(uuid "a7410d04-d08a-4b4a-bccf-7734e57007a9")
 	)
 	(junction
 		(at 39.37 119.38)
@@ -3624,6 +3648,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b3ad5315-e735-4e90-a8de-acde9ba56bdd")
+	)
+	(junction
+		(at 140.97 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b644baa9-18a3-49ad-a9e4-db757836dd1c")
 	)
 	(junction
 		(at 160.02 147.32)
@@ -3757,16 +3787,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 24.13) (xy 116.84 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01a79351-c720-4368-861f-17b344a13d7b")
-	)
-	(wire
-		(pts
 			(xy 165.1 81.28) (xy 165.1 85.09)
 		)
 		(stroke
@@ -3814,6 +3834,16 @@
 			(type default)
 		)
 		(uuid "07924276-b912-45fe-8359-d4c3ff0cd7a9")
+	)
+	(wire
+		(pts
+			(xy 199.39 87.63) (xy 199.39 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a5944c0-5ddc-48fc-bae3-3f770f2b4de4")
 	)
 	(wire
 		(pts
@@ -4087,6 +4117,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 72.39) (xy 199.39 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d51bf2-0627-4341-85f5-0523176bfb28")
+	)
+	(wire
+		(pts
 			(xy 48.26 154.94) (xy 48.26 153.67)
 		)
 		(stroke
@@ -4244,6 +4284,16 @@
 			(type default)
 		)
 		(uuid "3c97e25f-bede-4afb-831f-f5652c9a883b")
+	)
+	(wire
+		(pts
+			(xy 199.39 90.17) (xy 210.82 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d599c35-c9a6-4924-9319-eba5458b4abf")
 	)
 	(wire
 		(pts
@@ -4507,16 +4557,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 72.39) (xy 193.04 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a3765c6-b918-4cbe-89c1-3075e8f515ed")
-	)
-	(wire
-		(pts
 			(xy 154.94 111.76) (xy 158.75 111.76)
 		)
 		(stroke
@@ -4587,7 +4627,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 90.17) (xy 189.23 90.17)
+			(xy 140.97 90.17) (xy 148.59 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4737,6 +4777,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 57.15) (xy 148.59 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d703982-71cb-4f47-839f-2a8e64efe014")
+	)
+	(wire
+		(pts
 			(xy 267.97 17.78) (xy 267.97 25.4)
 		)
 		(stroke
@@ -4777,7 +4827,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 57.15) (xy 212.09 57.15)
+			(xy 189.23 57.15) (xy 199.39 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4817,13 +4867,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 72.39) (xy 167.64 72.39)
+			(xy 135.89 72.39) (xy 148.59 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8602ef47-220e-498b-9cfa-8ac6b8e81cb6")
+	)
+	(wire
+		(pts
+			(xy 148.59 90.17) (xy 189.23 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8650b070-8778-42e9-806c-d4bf92645efb")
 	)
 	(wire
 		(pts
@@ -5027,6 +5087,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 57.15) (xy 212.09 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a68c934-a613-46d9-82b6-91b35559ce88")
+	)
+	(wire
+		(pts
 			(xy 237.49 116.84) (xy 240.03 116.84)
 		)
 		(stroke
@@ -5097,17 +5167,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 34.29) (xy 116.84 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1ce8734-96e6-4ad7-8498-315b6dd13b6f")
-	)
-	(wire
-		(pts
-			(xy 189.23 90.17) (xy 210.82 90.17)
+			(xy 189.23 90.17) (xy 199.39 90.17)
 		)
 		(stroke
 			(width 0)
@@ -5787,6 +5847,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 87.63) (xy 148.59 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e947c0b4-59ac-4197-82e0-f95e3f77d640")
+	)
+	(wire
+		(pts
 			(xy 222.25 57.15) (xy 222.25 60.96)
 		)
 		(stroke
@@ -5824,6 +5894,16 @@
 			(type default)
 		)
 		(uuid "ecede2db-b40c-4f48-a1a0-5b3ff5eb8fca")
+	)
+	(wire
+		(pts
+			(xy 148.59 72.39) (xy 167.64 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed0bb757-cc36-4996-9f81-b0178aa3193b")
 	)
 	(wire
 		(pts
@@ -6075,16 +6155,6 @@
 		)
 		(uuid "04810092-eafb-4f07-bc8a-49f9d2d87def")
 	)
-	(label "SW1"
-		(at 132.08 24.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "05d916f3-3747-4381-b22d-ddfde53b05b2")
-	)
 	(label "FB"
 		(at 181.61 38.1 180)
 		(effects
@@ -6246,7 +6316,7 @@
 		(uuid "9f41d345-3b94-47d6-a063-299a49bd2131")
 	)
 	(label "SW2"
-		(at 193.04 72.39 0)
+		(at 189.23 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6314,16 +6384,6 @@
 			(justify left bottom)
 		)
 		(uuid "cf5f1f89-b84f-436a-bc03-2511f6f38238")
-	)
-	(label "SW2"
-		(at 132.08 34.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "da3f39ed-8cd0-4d23-b996-57e045514d0e")
 	)
 	(label "SW2"
 		(at 198.12 139.7 0)
@@ -6637,6 +6697,98 @@
 			(project "24V_Converter_6s_Li_ion"
 				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 148.59 68.58 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09665d87-7592-4b0f-8af7-640cee4df8bb")
+		(property "Reference" "C28"
+			(at 151.892 67.056 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "NM"
+			(at 150.876 70.104 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 147.6248 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC capacitor X7R"
+			(at 148.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 148.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c0f55552-44b5-4a51-84eb-b866e86789c6")
+		)
+		(pin "1"
+			(uuid "8f92792d-8636-4565-8a5b-846ee4d549a1")
+		)
+		(instances
+			(project "24V_Converter_6s_Li_ion"
+				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -7225,6 +7377,98 @@
 			(project "24V_Converter_6s_Li_ion"
 				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 199.39 60.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10802828-0b57-4717-9a51-ec1cab2ed209")
+		(property "Reference" "R35"
+			(at 202.946 59.436 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NM"
+			(at 201.422 59.436 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 201.168 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 199.39 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23192"
+			(at 199.39 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "810cf3c8-2f1f-4b47-bcdb-895893050279")
+		)
+		(pin "1"
+			(uuid "808cfc9d-7244-4266-9e75-52e572b0a92d")
+		)
+		(instances
+			(project "24V_Converter_6s_Li_ion"
+				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -7945,7 +8189,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 120.65 34.29 90)
+		(at 199.39 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7955,7 +8199,7 @@
 		(dnp no)
 		(uuid "1cedc1e4-17e5-4027-a0fa-15e2428c3669")
 		(property "Reference" "C26"
-			(at 122.174 37.592 0)
+			(at 202.692 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7965,8 +8209,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TBD"
-			(at 119.126 36.576 0)
+		(property "Value" "NM"
+			(at 201.676 85.344 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7977,7 +8221,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 124.46 33.3248 0)
+			(at 198.4248 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7988,7 +8232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 34.29 0)
+			(at 199.39 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7999,7 +8243,7 @@
 			)
 		)
 		(property "Description" "MLCC capacitor X7R"
-			(at 120.65 34.29 0)
+			(at 199.39 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8010,7 +8254,7 @@
 			)
 		)
 		(property "LCSC" "C49678"
-			(at 120.65 34.29 0)
+			(at 199.39 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8687,7 +8931,7 @@
 			)
 		)
 		(property "Value" "FDMS8333L"
-			(at 190.246 65.024 0)
+			(at 194.818 69.342 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9385,268 +9629,6 @@
 			(project "24V_Converter_6s_Li_ion"
 				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
 					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 128.27 24.13 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3f0f5447-d81d-42c5-a9ae-28a51a939b34")
-		(property "Reference" "R33"
-			(at 129.794 27.686 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TBD"
-			(at 129.794 26.162 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 128.27 25.908 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 128.27 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23192"
-			(at 128.27 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "199fbe11-15af-4574-89ec-c8059d9b3126")
-		)
-		(pin "1"
-			(uuid "558f1b2c-cff0-4fbc-9646-d1adb2f920a1")
-		)
-		(instances
-			(project "24V_Converter_6s_Li_ion"
-				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
-					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 120.65 24.13 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4158c689-903e-48c0-9c28-5be169342506")
-		(property "Reference" "C27"
-			(at 122.174 27.432 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TBD"
-			(at 119.126 26.416 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 124.46 23.1648 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "MLCC capacitor X7R"
-			(at 120.65 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C49678"
-			(at 120.65 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "26297a38-7e62-416f-b8ea-cde156ebf6cc")
-		)
-		(pin "1"
-			(uuid "5f84f8f7-e0dc-460f-aa32-6dbdb3c951d6")
-		)
-		(instances
-			(project "24V_Converter_6s_Li_ion"
-				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 116.84 39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "431aebd0-67e7-45d4-ab65-cef9387f123c")
-		(property "Reference" "#PWR033"
-			(at 116.84 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 116.84 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 116.84 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53749818-19ae-45de-9c4b-0cd231cc285e")
-		)
-		(instances
-			(project "24V_Converter_6s_Li_ion"
-				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
-					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -10539,6 +10521,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 148.59 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f2f2444-68e3-4272-871c-9a86b25ae747")
+		(property "Reference" "C27"
+			(at 151.892 82.296 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "NM"
+			(at 150.876 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 147.6248 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC capacitor X7R"
+			(at 148.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 148.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "22da020a-8fe0-4746-8f5e-b83b3d0bf324")
+		)
+		(pin "1"
+			(uuid "af45f61e-1596-4abd-991b-d9d27a8d73a4")
+		)
+		(instances
+			(project "24V_Converter_6s_Li_ion"
+				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+24V")
 		(at 242.57 17.78 0)
 		(unit 1)
@@ -11318,6 +11392,98 @@
 			(project "24V_Converter_6s_Li_ion"
 				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 199.39 68.58 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7975776c-c282-46a9-b2c0-bb4d543d92fe")
+		(property "Reference" "C29"
+			(at 202.692 67.056 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "NM"
+			(at 201.676 70.104 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 198.4248 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MLCC capacitor X7R"
+			(at 199.39 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 199.39 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8e147137-3b0b-417b-8369-330d511c53d1")
+		)
+		(pin "1"
+			(uuid "87956bc4-c332-49cd-857a-c8261a6007f3")
+		)
+		(instances
+			(project "24V_Converter_6s_Li_ion"
+				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -12819,6 +12985,98 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 148.59 76.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97aa3b9b-4e3b-4a8a-a3fa-16b9139daa3e")
+		(property "Reference" "R33"
+			(at 152.146 74.676 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NM"
+			(at 150.622 74.676 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 150.368 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 148.59 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23192"
+			(at 148.59 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ec70b30a-aa3e-4c03-9fc5-d29e41d109c2")
+		)
+		(pin "1"
+			(uuid "e19d1142-e6c6-490e-86ca-2e88fa1d58cf")
+		)
+		(instances
+			(project "24V_Converter_6s_Li_ion"
+				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 176.53 66.04 270)
 		(unit 1)
 		(body_style 1)
@@ -13068,6 +13326,98 @@
 			(project "24V_Converter_6s_Li_ion"
 				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 148.59 60.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7ff3bca-dc43-455c-b5b7-8335e46f1ea4")
+		(property "Reference" "R34"
+			(at 152.146 59.436 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NM"
+			(at 150.622 59.436 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 150.368 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 148.59 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23192"
+			(at 148.59 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b5109103-09a6-4ea8-9526-0de8f6d43f16")
+		)
+		(pin "1"
+			(uuid "3af21cf3-32c4-4cec-be97-02360c95bce5")
+		)
+		(instances
+			(project "24V_Converter_6s_Li_ion"
+				(path "/6bc3a6b5-0a71-4fb7-af7b-6537fefd0923"
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -13846,7 +14196,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 128.27 34.29 90)
+		(at 199.39 76.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13856,7 +14206,7 @@
 		(dnp no)
 		(uuid "bc09192e-1ee7-4b8d-9dd7-dcba6ea0ab83")
 		(property "Reference" "R32"
-			(at 129.794 37.846 90)
+			(at 202.946 74.676 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13866,8 +14216,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
-			(at 129.794 36.322 90)
+		(property "Value" "NM"
+			(at 201.422 74.676 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13878,7 +14228,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 128.27 36.068 90)
+			(at 201.168 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13889,7 +14239,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 34.29 0)
+			(at 199.39 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13900,7 +14250,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 128.27 34.29 0)
+			(at 199.39 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13911,7 +14261,7 @@
 			)
 		)
 		(property "LCSC" "C23192"
-			(at 128.27 34.29 0)
+			(at 199.39 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13959,7 +14309,7 @@
 			)
 		)
 		(property "Value" "FDMS8333L"
-			(at 190.246 84.074 0)
+			(at 193.294 88.646 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15569,7 +15919,7 @@
 			)
 		)
 		(property "Value" "FDMS8333L"
-			(at 141.478 65.532 0)
+			(at 144.272 69.088 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16180,7 +16530,7 @@
 			)
 		)
 		(property "Value" "FDMS8333L"
-			(at 141.478 85.344 0)
+			(at 144.272 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
